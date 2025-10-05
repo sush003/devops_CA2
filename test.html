@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Canvas</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 20px;
+        background: #000;
+        color: white;
+        font-family: Arial, sans-serif;
+      }
+      canvas {
+        border: 2px solid white;
+        background: #2d5a27;
+        display: block;
+        margin: 20px auto;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Canvas Test</h1>
+    <canvas id="testCanvas" width="800" height="600"></canvas>
+
+    <script>
+      const canvas = document.getElementById("testCanvas");
+      const ctx = canvas.getContext("2d");
+
+      console.log("Canvas:", canvas);
+      console.log("Context:", ctx);
+
+      // Draw a simple test
+      ctx.fillStyle = "#333";
+      ctx.fillRect(0, 250, 800, 100); // Horizontal road
+      ctx.fillRect(350, 0, 100, 600); // Vertical road
+
+      // Draw a test car
+      ctx.fillStyle = "red";
+      ctx.fillRect(100, 275, 30, 15);
+
+      console.log("Test drawing complete");
+    </script>
+  </body>
+</html>

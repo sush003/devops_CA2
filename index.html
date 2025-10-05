@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Traffic Intersection Simulator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Landing Page -->
+    <div id="landingPage" class="landing-page">
+      <div class="hero-section">
+        <div class="hero-content">
+          <h1 class="hero-title">🚦 Traffic Intersection Simulator</h1>
+          <p class="hero-subtitle">
+            Experience realistic traffic flow with smart cars, pedestrians, and
+            dynamic weather conditions
+          </p>
+
+          <div class="features">
+            <div class="feature">
+              <span class="feature-icon">🚗</span>
+              <span>Smart Cars</span>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">🚶</span>
+              <span>Pedestrians</span>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">🌦️</span>
+              <span>Weather Effects</span>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">💥</span>
+              <span>Collision System</span>
+            </div>
+          </div>
+
+          <button id="simulateBtn" class="simulate-btn">
+            <span class="btn-text">SIMULATE</span>
+            <span class="btn-icon">🚀</span>
+          </button>
+
+          <p class="hero-description">
+            Watch as cars obey traffic lights, queue at intersections, and react
+            to pedestrians. Experience different weather conditions that affect
+            driving behavior!
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Simulation Page (Hidden Initially) -->
+    <div id="simulationPage" class="simulation-page hidden">
+      <div class="container">
+        <div class="header">
+          <h1>Traffic Intersection Simulator</h1>
+          <button id="backBtn" class="back-btn">← Back to Home</button>
+        </div>
+
+        <div class="controls">
+          <button id="startBtn">Start</button>
+          <button id="pauseBtn">Pause</button>
+          <button id="resetBtn">Reset</button>
+
+          <div class="weather-controls">
+            <label for="weather">Weather:</label>
+            <select id="weather">
+              <option value="clear">Clear</option>
+              <option value="rain">Rain</option>
+              <option value="fog">Fog</option>
+              <option value="snow">Snow</option>
+            </select>
+          </div>
+
+          <div class="stats">
+            <span>Cars: <span id="carCount">0</span></span>
+            <span>Crashes: <span id="crashCount">0</span></span>
+            <span>Pedestrians: <span id="pedCount">0</span></span>
+          </div>
+        </div>
+
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+        <div class="info">
+          <p>
+            Cars follow traffic rules, queue at red lights, and resume after 3
+            seconds when hitting pedestrians.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cursor splash effect -->
+    <div id="cursor-splash"></div>
+
+    <script src="prism-background.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
